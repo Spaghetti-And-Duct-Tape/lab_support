@@ -48,7 +48,7 @@ end
 
 
 gem "rspec-rails", "~> 7.1"
-gem "factory_bot_rails", "~> 6.4"
+gem "factory_bot_rails", "~> 6.5"
 
 gem "rack-cors", "~> 2.0"
 
